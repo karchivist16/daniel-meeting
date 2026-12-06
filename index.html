@@ -167,32 +167,22 @@
       margin-bottom: 10px;
     }
     .tracker-meta span { margin-right: 16px; }
-    .attendance-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.85rem;
-      margin-bottom: 10px;
-    }
-    .attendance-table th {
-      background: var(--tag-bg);
-      padding: 5px 8px;
-      text-align: left;
-      border: 1px solid var(--border);
-      font-weight: 600;
-    }
-    .attendance-table td {
-      padding: 5px 8px;
-      border: 1px solid var(--border);
-    }
-    .attendance-table td:first-child { text-align: center; width: 50px; }
     .care-checklist {
-      font-size: 0.82rem;
-      color: var(--muted);
+      font-size: 0.85rem;
+      color: var(--text);
       padding-left: 4px;
       list-style: none;
+      margin-bottom: 8px;
     }
-    .care-checklist li { margin-bottom: 2px; }
-    .care-checklist li.done { text-decoration: line-through; }
+    .care-checklist li { margin-bottom: 4px; }
+    .care-checklist li.done { color: var(--muted); text-decoration: line-through; }
+    .tracker-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
     .tracker-empty {
       text-align: center;
       color: var(--muted);
@@ -938,110 +928,68 @@
       <h2>다니엘 1청 — 새가족 편입 트래커</h2>
       <p style="font-size:0.8rem; color:var(--muted); margin:-8px 0 16px;">간사: 지은 · 다움 · 희진 · 나현</p>
 
-    <!-- 9/20 편입 -->
     <div class="tracker-card">
-      <h4>김하선 (26기) — 희진진 서유진셀 <span class="tracker-badges"><span class="tracker-badge badge-att-3">3/4 출석</span><span class="tracker-badge badge-care-1">심방 예정</span></span></h4>
+      <h4>김하선 (26기) — 희진진 서유진셀</h4>
       <div class="tracker-meta">
         <span>편입일: 2026-09-20</span>
         <span>담당 간사: 희진</span>
       </div>
-      <table class="attendance-table">
-        <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-        <tbody>
-          <tr><td>1/4</td><td>9/20</td><td></td></tr>
-          <tr><td>2/4</td><td>10/18</td><td>셀모임 참여 + 저녁 식사</td></tr>
-          <tr><td>3/4</td><td>10/25</td><td></td></tr>
-          <tr><td>4/4</td><td></td><td></td></tr>
-        </tbody>
-      </table>
-      <p style="font-size:0.8rem; color:var(--muted); margin:6px 0 10px;">결석: 9/27 본가, 10/4 본가, 10/11</p>
       <ul class="care-checklist">
-        <li>☐ ① 셀장 심방 (2주 이내)</li>
-        <li>☐ ② 사역자 심방 연결</li>
+        <li>☐ ① 셀장 심방</li>
+        <li>☐ ② 간사 심방</li>
+        <li>☐ ③ 사역자 심방</li>
       </ul>
     </div>
 
-    <!-- 10/4 편입 -->
     <div class="tracker-card">
-      <h4>오동환 (24기) — 다움진 상현셀 <span class="tracker-badges"><span class="tracker-badge badge-att-4">4/4 출석</span><span class="tracker-badge badge-care-1">목사님 심방 대기</span></span></h4>
+      <h4>오동환 (24기) — 다움진 상현셀</h4>
       <div class="tracker-meta">
         <span>편입일: 2026-10-04</span>
         <span>담당 간사: 다움</span>
       </div>
-      <table class="attendance-table">
-        <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-        <tbody>
-          <tr><td>1/4</td><td>10/4</td><td>편입 첫 주</td></tr>
-          <tr><td>2/4</td><td>10/11</td><td>적응 양호</td></tr>
-          <tr><td>3/4</td><td>10/18</td><td></td></tr>
-          <tr><td>4/4</td><td>10/25</td><td></td></tr>
-        </tbody>
-      </table>
       <ul class="care-checklist">
         <li class="done">☑ ① 셀장 심방</li>
-        <li>☐ ② 사역자 심방 연결</li>
+        <li class="done">☑ ② 간사 심방</li>
+        <li>☐ ③ 사역자 심방</li>
       </ul>
     </div>
 
-    <!-- 10/18 편입 -->
     <div class="tracker-card">
-      <h4>배기산 (25기) — 다움진 효정셀 <span class="tracker-badges"><span class="tracker-badge badge-att-1">1/4 출석</span><span class="tracker-badge badge-care-1">목사님 심방 대기</span></span></h4>
+      <h4>배기산 (25기) — 다움진 효정셀</h4>
       <div class="tracker-meta">
         <span>편입일: 2026-10-18</span>
         <span>담당 간사: 다움</span>
       </div>
-      <table class="attendance-table">
-        <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-        <tbody>
-          <tr><td>1/4</td><td>10/18</td><td>편입 첫 주</td></tr>
-          <tr><td colspan="3" style="color:var(--muted); font-size:0.8rem;">출석 카운팅 완료</td></tr>
-        </tbody>
-      </table>
       <ul class="care-checklist">
         <li class="done">☑ ① 셀장 심방</li>
-        <li>☐ ② 사역자 심방 연결</li>
+        <li class="done">☑ ② 간사 심방</li>
+        <li>☐ ③ 사역자 심방</li>
       </ul>
     </div>
 
     <div class="tracker-card">
-      <h4>천장혁 (25기) — 다움진 예찬셀 <span class="tracker-badges"><span class="tracker-badge badge-att-2">2/4 출석</span><span class="tracker-badge badge-care-1">목사님 심방 대기</span></span></h4>
+      <h4>천장혁 (25기) — 다움진 예찬셀</h4>
       <div class="tracker-meta">
         <span>편입일: 2026-10-18</span>
         <span>담당 간사: 다움</span>
       </div>
-      <table class="attendance-table">
-        <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-        <tbody>
-          <tr><td>1/4</td><td>10/18</td><td>편입 첫 주</td></tr>
-          <tr><td>2/4</td><td>10/25</td><td></td></tr>
-          <tr><td colspan="3" style="color:var(--muted); font-size:0.8rem;">출석 카운팅 완료</td></tr>
-        </tbody>
-      </table>
       <ul class="care-checklist">
         <li class="done">☑ ① 셀장 심방</li>
-        <li>☐ ② 사역자 심방 연결</li>
+        <li class="done">☑ ② 간사 심방</li>
+        <li>☐ ③ 사역자 심방</li>
       </ul>
     </div>
 
-    <!-- 11/21 편입 -->
     <div class="tracker-card">
-      <h4>김예언 (26기) — 지은진 승혜셀 <span class="tracker-badges"><span class="tracker-badge badge-att-1">1/4 출석</span><span class="tracker-badge badge-care-1">목사님 심방 대기</span></span></h4>
+      <h4>김예언 (26기) — 지은진 승혜셀</h4>
       <div class="tracker-meta">
         <span>편입일: 2026-11-21</span>
         <span>담당 간사: 지은</span>
       </div>
-      <table class="attendance-table">
-        <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-        <tbody>
-          <tr><td>1/4</td><td>11/21</td><td>편입 첫 주</td></tr>
-          <tr><td>2/4</td><td></td><td></td></tr>
-          <tr><td>3/4</td><td></td><td></td></tr>
-          <tr><td>4/4</td><td></td><td></td></tr>
-        </tbody>
-      </table>
       <ul class="care-checklist">
         <li class="done">☑ ① 셀장 심방</li>
-        <li>☐ ② 사역자 심방 연결</li>
+        <li class="done">☑ ② 간사 심방</li>
+        <li>☐ ③ 사역자 심방</li>
       </ul>
     </div>
 
@@ -1049,24 +997,15 @@
       <details>
         <summary>완료된 트래킹 (1명)</summary>
         <div class="tracker-card">
-          <h4>우승원 (26기) — 지은진 윤환셀 <span class="tracker-badges"><span class="tracker-badge badge-att-4">4/4 출석</span><span class="tracker-badge badge-care-2">심방 완료</span></span></h4>
+          <h4>우승원 (26기) — 지은진 윤환셀</h4>
           <div class="tracker-meta">
             <span>편입일: 2026-10-04</span>
             <span>담당 간사: 지은</span>
-            <span>완료일: 2026-10-25</span>
           </div>
-          <table class="attendance-table">
-            <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-            <tbody>
-              <tr><td>1/4</td><td>10/4</td><td>편입 첫 주</td></tr>
-              <tr><td>2/4</td><td>10/11</td><td></td></tr>
-              <tr><td>3/4</td><td>10/18</td><td></td></tr>
-              <tr><td>4/4</td><td>10/25</td><td></td></tr>
-            </tbody>
-          </table>
           <ul class="care-checklist">
             <li class="done">☑ ① 셀장 심방</li>
-            <li class="done">☑ ② 사역자 심방 완료</li>
+            <li class="done">☑ ② 간사 심방</li>
+            <li class="done">☑ ③ 사역자 심방</li>
           </ul>
         </div>
       </details>
@@ -1082,25 +1021,16 @@
       <h2>다니엘 2청 — 새가족 편입 트래커</h2>
       <p style="font-size:0.8rem; color:var(--muted); margin:-8px 0 16px;">간사: 현준 · 재은 · 준서 · 혜주</p>
 
-    <!-- 11/21 편입 -->
     <div class="tracker-card">
-      <h4>장현준 (28기) — 현준진 유정셀 <span class="tracker-badges"><span class="tracker-badge badge-att-1">1/4 출석</span><span class="tracker-badge badge-care-1">심방 예정</span></span></h4>
+      <h4>장현준 (28기) — 현준진 유정셀</h4>
       <div class="tracker-meta">
         <span>편입일: 2026-11-21</span>
         <span>담당 간사: 현준</span>
       </div>
-      <table class="attendance-table">
-        <thead><tr><th>출석</th><th>날짜</th><th>비고</th></tr></thead>
-        <tbody>
-          <tr><td>1/4</td><td>11/21</td><td>편입 첫 주</td></tr>
-          <tr><td>2/4</td><td></td><td></td></tr>
-          <tr><td>3/4</td><td></td><td></td></tr>
-          <tr><td>4/4</td><td></td><td></td></tr>
-        </tbody>
-      </table>
       <ul class="care-checklist">
-        <li>☐ ① 셀장 심방 (2주 이내)</li>
-        <li>☐ ② 사역자 심방 연결</li>
+        <li>☐ ① 셀장 심방</li>
+        <li>☐ ② 간사 심방</li>
+        <li>☐ ③ 사역자 심방</li>
       </ul>
     </div>
 
